@@ -1,0 +1,182 @@
+{
+    "createClaim": {
+      "caseMemberKey": "exampleKey",
+      "createdBy": "PerformanceTest",
+      "exitReason": "Performance Test",
+      "exitDate": "2024-08-29T00:00:00Z"
+    },
+    "savePerson": {
+      "claimId": 17315,
+      "rcTitle": "01",
+      "firstname": "MANOGARAN",
+      "surname": "PAUL",
+      "maritalStatus": "",
+      "rcGender": "1",
+      "dateOfBirth": "1955-11-24T00:00:00",
+      "identityNumber": "5511245058087",
+      "passportNumber": "",
+      "rcCountryOfIssue": "",
+      "taxNumber": "1257104644",
+      "notTaxRegistered": false,
+      "notTaxRegisteredPassport": "",
+      "rcNoTaxNumberCountry": "",
+      "chorusWorkId": "",
+      "id": 17280,
+      "activeInd": 1
+    },
+    "saveContactDetails": {
+      "claimID": 17315,
+      "mobileNumber": "0813755299",
+      "emailAddress": "rfacorporatetesting@oldmutual.com",
+      "rcMethodOfComms": "",
+      "sameAddress": true,
+      "chorusWorkIdMobile": "",
+      "chorusWorkIdEmail": "",
+      "addresses": null,
+      "id": 17123,
+      "activeInd": 1
+    },
+    "saveAddress": {
+      "claimID": 17315,
+      "contactID": 17123,
+      "rcAddressType": "R",
+      "addressLine1": "",
+      "addressLine2": "",
+      "addressLine3": "1",
+      "addressLine4": "2",
+      "addressLine5": "3",
+      "addressCity": "4",
+      "addressPostCode": "5",
+      "chorusWorkId": "",
+      "id": 1474,
+      "activeInd": 1
+    },
+    "saveBrokerDetails": {
+      "id": 2381,
+      "activeInd": 1,
+      "claimID": 17315,
+      "name": "Bob",
+      "contactNumber": "0813755299",
+      "emailAddress": "test@email.com"
+    },
+    "saveMemberProduct": {
+      "id": 1026,
+      "activeInd": 1,
+      "claimID": 17315,
+      "schemeCode": "R999994D",
+      "schemeName": "Old Mutual SuperFund Provident Fund - Deferred Retirement",
+      "memberReference": "10007448",
+      "invPortfolioName": null,
+      "vestedProvidentAmount": 4788792.03,
+      "savingsAmount": 0,
+      "retirementAmount": 0,
+      "totalFundBalance": 4788792.03,
+      "vestedPensionAmount": 0,
+      "savingsAmount_Pending": 0,
+      "cashAtRetirement": 4788792.03,
+      "cashAtWithdrawal": 4788792.03,
+      "effectiveDate": null,
+      "alreadyClaimedSPW": false,
+      "lastWithdrawalDate": null,
+      "spwMinInServiceClaimThreshold": 2000,
+      "spwMaxFullClaimThreshold": 2000
+    },
+    "saveEEExit": {
+      "id": 17315,
+      "activeInd": 1,
+      "rcEEExitType": "1",
+      "eeExitDate": "2024-08-30"
+    },
+    "listExitPayments": {
+      "rcArrangement": "SF",
+      "rcRetirementBenefit": "DC",
+      "rcPlanType": "PROV",
+      "preserver": "E",
+      "optOut": false,
+      "rcClaimType": "0",
+      "rcExitType": "1",
+      "overNRA": false,
+      "exitDate": "2024-08-31",
+      "rcMethodOfPayment": 1
+    },
+    "savePaymentDetails": {
+      "id": 832,
+      "activeInd": 1,
+      "claimID": 17315,
+      "rcMethodOfPayment": "1",
+      "cashPercentage": 5,
+      "transferPercentage": 95,
+      "rcRandPercOption": "P",
+      "maxCashSelected": false,
+      "savingsPercentage": 0,
+      "maxSavingsSelected": false,
+      "rcSavingsRandPercOption": "P",
+      "annualIncome": 0
+    },
+    "saveEELien": [
+      {
+        "id": 313,
+        "activeInd": 1,
+        "claimID": 17315,
+        "rcLienType": "1"
+      }
+    ],
+    "confirmEmployeeDetails": {
+      "claimID": 17315,
+      "termsAndConditionsDate": "2024-08-29T16:47:42.680Z"
+    },
+    "saveTransferFund": {
+      "id": 582,
+      "activeInd": 1,
+      "claimID": 17315,
+      "payerKey": 2061691,
+      "fundType": "APR",
+      "fundName": "SANLAM STAFF UMBRELLA PENSION FUND",
+      "fundContact": "Bob",
+      "fundContactNumber": "0845677279",
+      "fundBankName": "ABSA",
+      "fundBankAccount": "4073214052",
+      "ifla": false,
+      "fundBankAccountHolder": "Sanlam Staff Umbrella Pension Fund",
+      "fundBankBranch": "632005",
+      "fundBankAccountType": "Current Account",
+      "omAdministered": false,
+      "rcRandPercOption": "P",
+      "transferPercentage": 100
+    },
+    "saveBank": {
+      "id": 474,
+      "activeInd": 1,
+      "claimID": 17315,
+      "bankCode": "POST",
+      "branchCode": "460005",
+      "accountNumber": "9876541230",
+      "bankAccountType": "1"
+    },
+    "savePaymentDetails": {
+      "id": 832,
+      "activeInd": 1,
+      "claimID": 17315,
+      "rcMethodOfPayment": "1",
+      "cashPercentage": 5,
+      "transferPercentage": 95,
+      "rcRandPercOption": "P",
+      "maxCashSelected": false,
+      "savingsPercentage": 0,
+      "maxSavingsSelected": false,
+      "rcSavingsRandPercOption": "P",
+      "annualIncome": 0
+    },
+    "addDocument": {
+      "claimID": 17315,
+      "documentName": "bank.pdf",
+      "memberReference": "string",
+      "schemeCode": "string",
+      "documentData": null,
+      "rcDocumentType": "SCLM0029"
+    },
+    "submitClaim": {
+      "claimID": 17315,
+      "termsAndConditionsDate": "2024-08-29T16:47:42.680Z"
+    }
+  }

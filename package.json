@@ -1,0 +1,18 @@
+{
+  "name": "2pot",
+  "version": "1.0.0",
+  "description": "K6.io testing for Corporate 2pot performance tests",
+  "main": "tests",
+  "files": [
+    "**/*.js"
+  ],
+  "scripts": {
+    "member_journey": "dotenv -e .env k6 run tests/member_journey.js",
+    "member_j_prom":"k6 run -o experimental-prometheus-rw tests/member_journey.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "dotenv-cli": "^7.4.2"
+  }
+}
